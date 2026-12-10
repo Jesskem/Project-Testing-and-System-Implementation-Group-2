@@ -60,8 +60,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token, message_id from Test Case 3 |
 | Test Steps | 1. Open Postman. 2. Set method to DELETE. 3. Enter the endpoint with channel_id and message_id. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 204 No Content, message disappears from the channel |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 204 No Content. The Discord API successfully processed the message deletion request. |
+| Status | PASS |
 
 ## Test Case 5: Invalid Token - API Discord (Negative Test)
 
