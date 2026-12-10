@@ -67,6 +67,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 204 No Content, message disappears from the channel |
 | Actual Result | HTTP 204 No Content. The Discord API successfully processed the message deletion request. |
 | Status | PASS |
+| Output |1.[] |
+| Testing Date | 10 Desember 2026 |
 
 ## Test Case 5: Invalid Token - API Discord (Negative Test)
 
