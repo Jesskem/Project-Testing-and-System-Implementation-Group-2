@@ -51,7 +51,10 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 200 OK, response contains the message id and the content sent, message appears in the channel |
 | Actual Result | HTTP 200 OK. The API successfully returned the message details, including message ID and the correct message content. |
 | Status | PASS |
-| Output | {"type":0,"content":"Hello from Jesli - System Testing Discord!","mentions":[],"mention_roles":[],"attachments":[],"embeds":[],"timestamp":"2026-12-10T08:46:35.315000+00:00","edited_timestamp":null,"flags":0,"components":[],"id":"1580506002237948056","channel_id":"1564690258954551388","author":{"id":"1580429265214640130","username":"dc system testing","avatar":null,"discriminator":"9467","public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,"global_name":null,"avatar_decoration_data":null,"collectibles":null,"display_name_styles":null,"banner_color":null,"clan":null,"primary_guild":null},"pinned":false,"mention_everyone":false,"tts":false} |
+| Output | {"type":0,"content":"Hello from Jesli - System Testing Discord!","mentions":[],"mention_roles":[],
+"attachments":[],"embeds":[],"timestamp":"2026-12-10T08:46:35.315000+00:00","edited_timestamp":null,"flags":0,"components":[],"id":"1580506002237948056","channel_id":"1564690258954551388","author":{"id":"1580429265214640130","username":"dc system testing","avatar":null,"discriminator":"9467","public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,
+"global_name":null,"avatar_decoration_data":null,"collectibles":null,"display_name_styles":null,"banner_color":null,
+"clan":null,"primary_guild":null},"pinned":false,"mention_everyone":false,"tts":false} |
 | Testing Date | 10 Desember 2026 |
 
 ## Test Case 4: Delete Message - API Discord
