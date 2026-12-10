@@ -83,6 +83,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 401 Unauthorized, response contains an authorization error message |
 | Actual Result | HTTP 401 Unauthorized. The API returned the message 401: Unauthorized with error code 0 |
 | Status | PASS |
+| Output | {"message": "401: Unauthorized","code": 0} |
+| Testing Date | 10 Desember 2026 |
 
 ---
 
