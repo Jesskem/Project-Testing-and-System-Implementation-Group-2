@@ -74,8 +74,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | None |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter the endpoint. 4. Add header Authorization: Bot invalidtoken123. 5. Send the request. |
 | Expected Result | HTTP 401 Unauthorized, response contains an authorization error message |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 401 Unauthorized. The API returned the message 401: Unauthorized with error code 0 |
+| Status | PASS |
 
 ---
 
