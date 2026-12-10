@@ -21,7 +21,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Actual Result | HTTP 200 OK. Response JSON successfully returned bot information, including bot ID and username. |
 | Status | PASS |
 | Output | {        "id": "1580429265214640130","username": "dc system testing","avatar": null,"discriminator": "9467","public_flags": 0,"flags": 0,"bot": true,"banner": null,"accent_color": null,"global_name": null,"avatar_decoration_data": null,"collectibles": null,"display_name_styles": null, "banner_color": null,"clan": null,"primary_guild": null,"mfa_enabled": false,"locale": "en-US","premium_type": 0,"email": null,"verified": true,"bio": "" }    |
-
+| Testing Date | 09 Desember 2026  |
 ## Test Case 2: Get Bot Guilds - API Discord
 
 | Attribute | Description |
