@@ -35,6 +35,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 200 OK, response is a JSON array of guilds |
 | Actual Result | HTTP 200 OK. Response JSON successfully returned the list of Discord servers joined by the bot, including guild ID and server name (NOCTRA) |
 | Status | PASS |
+| Output | [ {"id": "1564595677189902346","name": "NOCTRA","icon": "6a190262d7d86378a698edd707a83933","banner": null,"owner": false,"permissions": "2248473465835073","features": ["SOUNDBOARD"]}]  |
+| Testing Date | 09 Desember 2026 |
 
 ## Test Case 3: Send Message - API Discord
 
