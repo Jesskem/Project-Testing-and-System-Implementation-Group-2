@@ -1,91 +1,88 @@
 
-# Discord Application Testing
-## Test Cases - Additional Testing
+# Test Cases - Razan
 
-**Application:** Discord  
-**API Testing Tool:** Postman  
-**Interface Testing Tool:** Katalon Recorder  
-**API Version:** Discord API v10
+Aplikasi: Discord  
+Tools: Postman (API), Katalon Recorder (Interface)
 
 ---
 
-# A. API TESTING (Postman)
+# BAGIAN API (Postman)
 
-## Test Case 1: Get User Information by User ID
+## Test Case 1: Get User Information by User ID - API Discord
 
 | Attribute | Description |
 |---|---|
 | Test Case ID | TC-BE-06 |
 | Test Scenario | Verify the API can retrieve public information of a specific Discord user |
-| API Endpoint | `/api/v10/users/{user_id}` |
+| API Endpoint | /api/v10/users/{user_id} |
 | HTTP Method | GET |
 | Preconditions | Valid bot token and valid user ID |
-| Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid user_id. 4. Add header `Authorization: Bot {token}`. 5. Send the request. |
-| Expected Result | HTTP 200 OK, response JSON contains user ID, username, and global_name when available. |
-| Actual Result | (Fill after testing) |
+| Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid user_id. 4. Add header Authorization: Bot {token}. 5. Send the request. |
+| Expected Result | HTTP 200 OK, response JSON contains user ID, username, and global_name when available |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 2: Get Guild Roles
+## Test Case 2: Get Guild Roles - API Discord
 
 | Attribute | Description |
 |---|---|
 | Test Case ID | TC-BE-07 |
 | Test Scenario | Verify the bot can retrieve all roles available in a Discord server |
-| API Endpoint | `/api/v10/guilds/{guild_id}/roles` |
+| API Endpoint | /api/v10/guilds/{guild_id}/roles |
 | HTTP Method | GET |
 | Preconditions | Valid bot token and bot is a member of the server |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. Send the request. |
-| Expected Result | HTTP 200 OK, response returns a JSON array containing role ID, name, and permissions. |
-| Actual Result | (Fill after testing) |
+| Expected Result | HTTP 200 OK, response returns a JSON array containing role ID, name, and permissions |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 3: Create a New Role
+## Test Case 3: Create a New Role - API Discord
 
 | Attribute | Description |
 |---|---|
 | Test Case ID | TC-BE-08 |
 | Test Scenario | Verify the bot can create a new role in a Discord server |
-| API Endpoint | `/api/v10/guilds/{guild_id}/roles` |
+| API Endpoint | /api/v10/guilds/{guild_id}/roles |
 | HTTP Method | POST |
 | Preconditions | Valid bot token and bot has Manage Roles permission |
-| Test Steps | 1. Open Postman. 2. Set method to POST. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. Enter JSON body `{"name": "API Tester Role", "color": 3447003}`. 6. Send the request. |
-| Expected Result | HTTP 200 OK, response contains the newly created role ID and name "API Tester Role". |
-| Actual Result | (Fill after testing) |
+| Test Steps | 1. Open Postman. 2. Set method to POST. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. In Body (raw JSON) enter {"name": "API Tester Role", "color": 3447003}. 6. Send the request. |
+| Expected Result | HTTP 200 OK, response contains the newly created role ID and name "API Tester Role" |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 4: Get Guild Bans
+## Test Case 4: Get Guild Bans - API Discord
 
 | Attribute | Description |
 |---|---|
 | Test Case ID | TC-BE-09 |
 | Test Scenario | Verify the bot can retrieve the list of banned users in a Discord server |
-| API Endpoint | `/api/v10/guilds/{guild_id}/bans` |
+| API Endpoint | /api/v10/guilds/{guild_id}/bans |
 | HTTP Method | GET |
 | Preconditions | Valid bot token and bot has Ban Members permission |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. Send the request. |
-| Expected Result | HTTP 200 OK, response returns a JSON array containing banned user information. An empty array is acceptable if there are no bans. |
-| Actual Result | (Fill after testing) |
+| Expected Result | HTTP 200 OK, response returns a JSON array containing banned user information. An empty array is acceptable if there are no bans |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 5: Get User Information with Invalid User ID
+## Test Case 5: Get User Information with Invalid User ID - API Discord (Negative Test)
 
 | Attribute | Description |
 |---|---|
 | Test Case ID | TC-BE-10 |
 | Test Scenario | Verify the API rejects a request containing an invalid user ID |
-| API Endpoint | `/api/v10/users/invalid_user_id` |
+| API Endpoint | /api/v10/users/invalid_user_id |
 | HTTP Method | GET |
 | Preconditions | Valid bot token |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with an invalid user ID. 4. Add Authorization header. 5. Send the request. |
-| Expected Result | HTTP 400 Bad Request, response indicates that the user ID is invalid or malformed. |
-| Actual Result | (Fill after testing) |
+| Expected Result | HTTP 400 Bad Request, response indicates that the user ID is invalid or malformed |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
 ---
 
-# B. INTERFACE TESTING (Katalon Recorder)
+# BAGIAN INTERFACE (Katalon Recorder, functional)
 
-## Test Case 6: Change Profile Display Name
+## Test Case 6: Change Profile Display Name - FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -96,11 +93,11 @@
 | Test Type | Positive Testing |
 | Preconditions | User is logged in |
 | Test Steps | 1. Open User Settings. 2. Select Profiles. 3. Find the Display Name field. 4. Change the display name to "Tester Discord". 5. Click Save Changes. |
-| Expected Result | Display name is successfully updated and the new name appears on the user's profile. |
-| Actual Result | (Fill after testing) |
+| Expected Result | Display name is successfully updated and the new name appears on the user's profile |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 7: Upload Profile Avatar
+## Test Case 7: Upload Profile Avatar - FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -111,11 +108,11 @@
 | Test Type | Positive Testing |
 | Preconditions | User is logged in and has a valid image file available |
 | Test Steps | 1. Open User Settings. 2. Select Profiles. 3. Click Change Avatar. 4. Select an image from the computer. 5. Adjust the image if necessary. 6. Click Apply and Save Changes. |
-| Expected Result | The new avatar is successfully uploaded and displayed on the user's profile. |
-| Actual Result | (Fill after testing) |
+| Expected Result | The new avatar is successfully uploaded and displayed on the user's profile |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 8: Mute a Server
+## Test Case 8: Mute a Server - FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -126,11 +123,11 @@
 | Test Type | Positive Testing |
 | Preconditions | User is logged in and has joined at least one server |
 | Test Steps | 1. Open a Discord server. 2. Click the server name at the top. 3. Select Notification Settings. 4. Enable Mute Server. 5. Save or close settings if automatically saved. |
-| Expected Result | The server is successfully muted and its notification settings indicate that notifications are disabled. |
-| Actual Result | (Fill after testing) |
+| Expected Result | The server is successfully muted and its notification settings indicate that notifications are disabled |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 9: Change Chat Text Size
+## Test Case 9: Change Chat Text Size - FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -141,11 +138,11 @@
 | Test Type | Positive Testing |
 | Preconditions | User is logged in |
 | Test Steps | 1. Open User Settings. 2. Select Accessibility. 3. Find the Chat Font Scaling setting. 4. Change the font size using the available slider. 5. Return to a text channel. |
-| Expected Result | The chat text size changes according to the selected font scaling value. |
-| Actual Result | (Fill after testing) |
+| Expected Result | The chat text size changes according to the selected font scaling value |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
 
-## Test Case 10: Enable Two-Factor Authentication (2FA)
+## Test Case 10: Enable Two-Factor Authentication (2FA) - FRONT END Discord
 
 | Attribute | Description |
 |---|---|
@@ -156,43 +153,6 @@
 | Test Type | Positive Testing |
 | Preconditions | User is logged in and has access to account security settings |
 | Test Steps | 1. Open User Settings. 2. Select My Account. 3. Find the Two-Factor Authentication section. 4. Click Enable Two-Factor Auth. 5. Follow setup instructions using an authenticator app. |
-| Expected Result | Discord successfully initiates the 2FA setup process and displays the verification step. After completing verification, 2FA is enabled on the account. |
-| Actual Result | (Fill after testing) |
+| Expected Result | Discord successfully initiates the 2FA setup process and displays the verification step. After completing verification, 2FA is enabled on the account |
+| Actual Result | (isi setelah test dijalankan) |
 | Status | (PASS / FAIL) |
-
----
-
-# C. TEST EXECUTION SUMMARY
-
-| Test Case ID | Testing Type | Feature | Status |
-|---|---|---|---|
-| TC-BE-06 | API | Get User Information | Not Tested |
-| TC-BE-07 | API | Get Guild Roles | Not Tested |
-| TC-BE-08 | API | Create a New Role | Not Tested |
-| TC-BE-09 | API | Get Guild Bans | Not Tested |
-| TC-BE-10 | API | Invalid User ID | Not Tested |
-| TC-FE-06 | Interface | Change Display Name | Not Tested |
-| TC-FE-07 | Interface | Upload Profile Avatar | Not Tested |
-| TC-FE-08 | Interface | Mute a Server | Not Tested |
-| TC-FE-09 | Interface | Change Chat Text Size | Not Tested |
-| TC-FE-10 | Interface | Enable 2FA | Not Tested |
-
----
-
-# D. TESTING SUMMARY
-
-| Testing Category | Number of Test Cases |
-|---|---:|
-| API Testing | 5 |
-| Interface Testing | 5 |
-| **Total** | **10** |
-
-**Testing Objective:**
-
-To verify Discord application functionality through API testing using Postman and functional interface testing using Katalon Recorder.
-
-**Note:**
-- All test cases must be executed before assigning PASS or FAIL.
-- Use a valid Discord bot token for API testing.
-- Never upload API tokens, passwords, or 2FA secrets to GitHub.
-- Use a dedicated testing account for interface testing.
