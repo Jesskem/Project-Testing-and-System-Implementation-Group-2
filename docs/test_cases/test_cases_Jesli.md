@@ -46,8 +46,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token, bot has Send Messages permission in the channel |
 | Test Steps | 1. Open Postman. 2. Set method to POST. 3. Enter the endpoint with a valid channel_id. 4. Add Authorization header. 5. In Body (raw JSON) enter {"content": "Hello from system testing"}. 6. Send the request. |
 | Expected Result | HTTP 200 OK, response contains the message id and the content sent, message appears in the channel |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 200 OK. The API successfully returned the message details, including message ID and the correct message content. |
+| Status | PASS |
 
 ## Test Case 4: Delete Message - API Discord
 
