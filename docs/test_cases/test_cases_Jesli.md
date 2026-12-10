@@ -18,8 +18,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | A valid Discord bot token is available |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter the endpoint. 4. Add header Authorization: Bot {token}. 5. Send the request. |
 | Expected Result | HTTP 200 OK, response JSON contains id, username, and bot = true |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 200 OK. Response JSON successfully returned bot information, including bot ID and username. |
+| Status | PASS |
 
 ## Test Case 2: Get Bot Guilds - API Discord
 
