@@ -32,8 +32,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token, bot already added to at least one server |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter the endpoint. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 200 OK, response is a JSON array of guilds |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 200 OK. Response JSON successfully returned the list of Discord servers joined by the bot, including guild ID and server name (NOCTRA) |
+| Status | PASS |
 
 ## Test Case 3: Send Message - API Discord
 
