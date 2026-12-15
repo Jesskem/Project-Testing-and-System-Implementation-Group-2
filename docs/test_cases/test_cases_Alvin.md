@@ -34,8 +34,10 @@
 | Preconditions | Valid bot token, bot has Manage Channels permission in the guild |
 | Test Steps | 1. Open Postman.<br>2. Set method to POST.<br>3. Enter the endpoint with a valid guild_id.<br>4. Add Authorization header.<br>5. In Body (raw JSON) enter `{"name": "api-test-channel", "type": 0}`.<br>6. Send the request.<br>7. Save the returned channel id. |
 | Expected Result | HTTP 201 Created, response contains the new channel id, name "api-test-channel", and type 0, channel appears in the server |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 200 OK (atau HTTP 201 Created jika POST), response JSON returned with id "1582374572622086174", name "api-test-channel", type 0, and guild_id "1342744019280724038" |
+| Status | (PASS) |
+| Output | {"id":"1582374572622086174","type":0,"last_message_id":null,"flags":0,"guild_id":"1342744019280724038","name":"api-test-channel","parent_id":null,"rate_limit_per_user":0,"topic":null,"position":1,"permission_overwrites":[],"nsfw":false} |
+| Test Date | 15/12/2026 |
 
 ## Test Case 3: Modify Channel - API Discord
 
