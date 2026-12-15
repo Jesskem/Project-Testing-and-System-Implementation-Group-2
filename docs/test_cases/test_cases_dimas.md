@@ -20,25 +20,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 200 OK, response JSON contains id, name, and type of the channel |
 | Actual Result | HTTP 200 OK. Response JSON contains id "1342744019280724041", name "general", and type 0. |
 | Status | (PASS) |
-| Output | `{
-    "id": "1342744019280724041",
-    "type": 0,
-    "last_message_id": "1582294384416788492",
-    "flags": 0,
-    "guild_id": "1342744019280724038",
-    "name": "general",
-    "parent_id": "1342744019280724039",
-    "rate_limit_per_user": 0,
-    "topic": null,
-    "position": 0,
-    "permission_overwrites": [],
-    "nsfw": false,
-    "icon_emoji": {
-        "id": null,
-        "name": "👋"
-    },
-    "theme_color": null
-}` |
+| Output | `{"id":"1342744019280724041","type":0,"last_message_id":"1582294384416788492","flags":0,"guild_id":"1342744019280724038","name":"general","parent_id":"1342744019280724039","rate_limit_per_user":0,"topic":null,"position":0,"permission_overwrites":[],"nsfw":false,"icon_emoji":{"id":null,"name":"👋"},"theme_color":null}
+` |
 | Test Date | 15/12/2026
 
 ## Test Case 2: Get Channel Messages - API Discord
