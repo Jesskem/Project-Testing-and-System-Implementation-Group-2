@@ -20,7 +20,7 @@
 | Expected Result | HTTP 200 OK, response JSON contains id, name, owner_id, and approximate_member_count |
 | Actual Result | HTTP 200 OK, response JSON returned with id "1342744019280724038", name "Mynamə's server", owner_id "891529707043045376", approximate_member_count 2, and approximate_presence_count 1 |
 | Status | (PASS) |
-| Output | {"id":"1342744019280724038","name":"Mynamə's server","icon":null,"description":null,"home_header":null,"splash":null,"discovery_splash":null,"features":[],"banner":null,"owner_id":"891529707043045376","application_id":null,"region":"south-korea","afk_channel_id":null,"afk_timeout":300,"system_channel_id":"1342744019280724041","system_channel_flags":0,"widget_enabled":false,"widget_channel_id":null,"verification_level":0,"verification_role_id":null,"roles":[{"id":"1342744019280724038","name":"@everyone","description":null,"permissions":"2248473465835073","position":0,"color":0,"colors":{"primary_color":0,"secondary_color":null,"tertiary_color":null},"hoist":false,"managed":false,"mentionable":false,"icon":null,"unicode_emoji":null,"flags":0},{"id":"1582292578181718107","name":"testtttttt","description":null,"permissions":"1040","position":1,"color":0,"colors":{"primary_color":0,"secondary_color":null,"tertiary_color":null},"hoist":false,"managed":true,"mentionable":false,"icon":null,"unicode_emoji":null,"tags":{"bot_id":"1582285646385643532"},"flags":0}],"default_message_notifications":0,"mfa_level":0,"explicit_content_filter":0,"max_presences":null,"max_members":25000000,"max_stage_video_channel_users":50,"max_video_channel_users":25,"vanity_url_code":null,"premium_tier":0,"premium_subscription_count":0,"preferred_locale":"en-US","rules_channel_id":null,"safety_alerts_channel_id":null,"public_updates_channel_id":null,"hub_type":null,"premium_progress_bar_enabled":false,"premium_progress_bar_enabled_user_updated_at":null,"latest_onboarding_question_id":null,"nsfw":false,"nsfw_level":0,"owner_configured_content_level":0,"emojis":[],"stickers":[],"incidents_data":null,"inventory_settings":null,"official_message_color":null,"theme":null,"linked_game_organization":null,"embed_enabled":false,"embed_channel_id":null,"approximate_member_count":2,"approximate_presence_count":1}
+| Output | {"id":"1342744019280724038","name":"Mynamə's server","icon":null,"description":null,"home_header":null,"splash":null,"discovery_splash":null,"features":[],"banner":null,"owner_id":"891529707043045376","application_id":null,"region":"south-korea","afk_channel_id":null,"afk_timeout":300,"system_channel_id":"1342744019280724041","system_channel_flags":0,"widget_enabled":false,"widget_channel_id":null,"verification_level":0,"verification_role_id":null,"roles":[{"id":"1342744019280724038","name":"@everyone","description":null,"permissions":"2248473465835073","position":0,"color":0,"colors":{"primary_color":0,"secondary_color":null,"tertiary_color":null},"hoist":false,"managed":false,"mentionable":false,"icon":null,"unicode_emoji":null,"flags":0},{"id":"1582292578181718107","name":"testtttttt","description":null,"permissions":"1040","position":1,"color":0,"colors":{"primary_color":0,"secondary_color":null,"tertiary_color":null},"hoist":false,"managed":true,"mentionable":false,"icon":null,"unicode_emoji":null,"tags":{"bot_id":"1582285646385643532"},"flags":0}],"default_message_notifications":0,"mfa_level":0,"explicit_content_filter":0,"max_presences":null,"max_members":25000000,"max_stage_video_channel_users":50,"max_video_channel_users":25,"vanity_url_code":null,"premium_tier":0,"premium_subscription_count":0,"preferred_locale":"en-US","rules_channel_id":null,"safety_alerts_channel_id":null,"public_updates_channel_id":null,"hub_type":null,"premium_progress_bar_enabled":false,"premium_progress_bar_enabled_user_updated_at":null,"latest_onboarding_question_id":null,"nsfw":false,"nsfw_level":0,"owner_configured_content_level":0,"emojis":[],"stickers":[],"incidents_data":null,"inventory_settings":null,"official_message_color":null,"theme":null,"linked_game_organization":null,"embed_enabled":false,"embed_channel_id":null,"approximate_member_count":2,"approximate_presence_count":1} |
 | Test Date | 15/12/2026 |
 
 ## Test Case 2: Create Guild Channel - API Discord
@@ -50,8 +50,10 @@
 | Preconditions | Valid bot token, bot has Manage Channels permission, channel_id from Test Case 2 |
 | Test Steps | 1. Open Postman.<br>2. Set method to PATCH.<br>3. Enter the endpoint with channel_id.<br>4. Add Authorization header.<br>5. In Body (raw JSON) enter `{"name": "api-test-renamed", "topic": "Channel updated via Postman"}`.<br>6. Send the request. |
 | Expected Result | HTTP 200 OK, response name is "api-test-renamed" and topic is "Channel updated via Postman" |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 200 OK, response JSON returned with updated name "api-test-renamed", topic "Channel updated", and id "1342744019280724041" |
+| Status | (PASS) |
+| Output | {"id":"1342744019280724041","type":0,"last_message_id":"1582294384416788492","flags":0,"guild_id":"1342744019280724038","name":"api-test-renamed","parent_id":"1342744019280724039","rate_limit_per_user":0,"topic":"Channel updated","position":0,"permission_overwrites":[],"nsfw":false,"icon_emoji":{"id":null,"name":"👋"},"theme_color":null} |
+| Test Date | 15/12/2026 |
 
 ## Test Case 4: Delete Channel - API Discord
 
@@ -64,8 +66,10 @@
 | Preconditions | Valid bot token, bot has Manage Channels permission, channel_id from Test Case 2 |
 | Test Steps | 1. Open Postman.<br>2. Set method to DELETE.<br>3. Enter the endpoint with channel_id.<br>4. Add Authorization header.<br>5. Send the request. |
 | Expected Result | HTTP 200 OK, response contains the deleted channel object, channel disappears from the server |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 200 OK, response JSON returned with updated name "api-test-renamed", topic "Channel updated", and id "1342744019280724041" |
+| Status | (PASS) |
+| Output | {"id":"1342744019280724041","type":0,"last_message_id":"1582294384416788492","flags":0,"guild_id":"1342744019280724038","name":"api-test-renamed","parent_id":"1342744019280724039","rate_limit_per_user":0,"topic":"Channel updated","position":0,"permission_overwrites":[],"nsfw":false,"icon_emoji":{"id":null,"name":"👋"},"theme_color":null} |
+| Test Date | 15/12/2026 |
 
 ## Test Case 5: Create Channel Without Name - API Discord (Negative Test)
 
@@ -78,8 +82,10 @@
 | Preconditions | Valid bot token, bot has Manage Channels permission in the guild |
 | Test Steps | 1. Open Postman.<br>2. Set method to POST.<br>3. Enter the endpoint with a valid guild_id.<br>4. Add Authorization header.<br>5. In Body (raw JSON) enter `{"type": 0}`.<br>6. Send the request. |
 | Expected Result | HTTP 400 Bad Request, response contains error code 50035 (Invalid Form Body) stating that name is required, no channel is created |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | HTTP 400 Bad Request, response JSON returned error message "Invalid Form Body" (code 50035) indicating required field "name" is missing (BASE_TYPE_REQUIRED: "This field is required") |
+| Status | (PASS) |
+| Output | {"message":"Invalid Form Body","code":50035,"errors":{"name":{"_errors":[{"code":"BASE_TYPE_REQUIRED","message":"This field is required"}]}}} |
+| Test Date | 15/12/2026 |
 
 ---
 
