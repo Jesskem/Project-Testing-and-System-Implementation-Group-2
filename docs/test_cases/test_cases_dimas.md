@@ -20,7 +20,25 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 200 OK, response JSON contains id, name, and type of the channel |
 | Actual Result | HTTP 200 OK. Response JSON contains id "1342744019280724041", name "general", and type 0. |
 | Status | (PASS) |
-| Output | `{"type":0,"content":"halo","mentions":[],"mention_roles":[],"attachments":[],"embeds":[],"timestamp":"2026-12-15T07:12:58.853000+00:00","edited_timestamp":null,"flags":0,"components":[],"id":"1582294384416788492","channel_id":"1342744019280724041","author":{"id":"1582285646385643532","username":"kon","avatar":"49501c825e4ab51dca4e19ea47409bdb","discriminator":"0317","public_flags":0,"flags":0,"bot":true,"banner":null,"accent_color":null,"global_name":null,"avatar_decoration_data":null,"collectibles":null,"display_name_styles":null,"banner_color":null,"clan":null,"primary_guild":null},"pinned":false,"mention_everyone":false,"tts":false}` |
+| Output | `{
+    "id": "1342744019280724041",
+    "type": 0,
+    "last_message_id": "1582294384416788492",
+    "flags": 0,
+    "guild_id": "1342744019280724038",
+    "name": "general",
+    "parent_id": "1342744019280724039",
+    "rate_limit_per_user": 0,
+    "topic": null,
+    "position": 0,
+    "permission_overwrites": [],
+    "nsfw": false,
+    "icon_emoji": {
+        "id": null,
+        "name": "👋"
+    },
+    "theme_color": null
+}` |
 | Test Date | 15/12/2026
 
 ## Test Case 2: Get Channel Messages - API Discord
