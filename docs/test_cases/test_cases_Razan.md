@@ -69,7 +69,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 200 OK, response returns a JSON array containing banned user information. An empty array is acceptable if there are no bans |
 | Actual Result | (isi setelah test dijalankan) |
 | Status | PASS |
-| Output |  "id": "1582730268756807743", "username": "testing weapons on homeless","avatar": null, "discriminator": "2650", "public_flags": 0, "flags": 0,"bot": true, "banner": null,"accent_color": null,"global_name": null,"avatar_decoration_data": null,"collectibles": null,"display_name_styles": null,"banner_color": null,"clan": null,"primary_guild": null |
+| Output | [] |
 | Test Date | 16/12/2026 |
 
 ## Test Case 5: Get User Information with Invalid User ID - API Discord (Negative Test)
@@ -85,7 +85,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 400 Bad Request, response indicates that the user ID is invalid or malformed |
 | Actual Result | (isi setelah test dijalankan) |
 | Status | PASS |
-| Output |  "id": "1582730268756807743", "username": "testing weapons on homeless","avatar": null, "discriminator": "2650", "public_flags": 0, "flags": 0,"bot": true, "banner": null,"accent_color": null,"global_name": null,"avatar_decoration_data": null,"collectibles": null,"display_name_styles": null,"banner_color": null,"clan": null,"primary_guild": null |
+| Output | {"message": "Invalid Form Body","code": 50035,"errors": {"user_id": {"_errors": [{"code": "NUMBER_TYPE_COERCE","message": "Value \"invalid_user_id\" is not snowflake."}]}}} |
 | Test Date | 16/12/2026 |
 
 ---
