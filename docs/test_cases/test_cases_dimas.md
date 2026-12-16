@@ -65,8 +65,10 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token, bot has Add Reactions permission, valid message_id, emoji is URL-encoded (e.g. %F0%9F%91%8D) |
 | Test Steps | 1. Open Postman. 2. Set method to PUT. 3. Enter the endpoint with channel_id, message_id, and encoded emoji. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 204 No Content, the reaction appears on the message in the channel |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | The API successfully processed the reaction request and returned HTTP 204 No Content. The emoji reaction was successfully added to the selected message in the Discord channel.
+| Status | PASS |
+| Output |{}
+| Test Date | 15/12/2026 |
 
 ## Test Case 5: Send Empty Message - API Discord (Negative Test)
 
@@ -79,12 +81,12 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token, bot has Send Messages permission in the channel |
 | Test Steps | 1. Open Postman. 2. Set method to POST. 3. Enter the endpoint with a valid channel_id. 4. Add Authorization header. 5. In Body (raw JSON) enter {"content": ""}. 6. Send the request. |
 | Expected Result | HTTP 400 Bad Request, response contains an error message that the message cannot be empty (error code 50006) |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
-
+| Actual Result | The API rejected the request and returned HTTP 400 Bad Request with error code 50006, indicating that the message content cannot be empty. |
+| Status | PASS |
+| Test Date | 15/12/2026 |
 ---
 
-# BAGIAN INTERFACE (Katalon Recorder, functional)
+# BAGIAN INTERFACE (Selenium, functional)
 
 ## Test Case 6: Create a Text Channel - FRONT END Discord
 
@@ -99,7 +101,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Open the server. 2. Click the "+" icon next to "Text Channels". 3. Choose "Text" channel type. 4. Enter the channel name "testing-channel". 5. Click Create Channel. |
 | Expected Result | The new channel "testing-channel" appears in the Text Channels list and opens automatically |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS  |
 
 ## Test Case 7: Edit a Message - FRONT END Discord
 
@@ -114,7 +116,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Hover over the user's own message. 2. Click the "Edit" (pencil) icon. 3. Change the text to "Message edited by tester". 4. Press Enter. |
 | Expected Result | The message text is updated and an "(edited)" label appears next to it |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS |
 
 ## Test Case 8: Add Reaction to a Message - FRONT END Discord
 
@@ -129,7 +131,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Hover over a message. 2. Click the "Add Reaction" icon. 3. Select the thumbs up emoji. |
 | Expected Result | The thumbs up reaction appears below the message with a count of 1 |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS |
 
 ## Test Case 9: Search Messages - FRONT END Discord
 
@@ -144,7 +146,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Open the server. 2. Click the search box at the top right. 3. Type "testing". 4. Press Enter. |
 | Expected Result | The search results panel shows messages containing the keyword "testing" |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | FAIL |
 
 ## Test Case 10: Send Friend Request to Non-existent Username - FRONT END Discord
 
@@ -159,5 +161,5 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Click "Friends" on the home page. 2. Click "Add Friend". 3. Enter the username "zz_user_not_exist_98765". 4. Click Send Friend Request. |
 | Expected Result | An error message appears (user not found / unable to send request) and no request is created |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS |
 
