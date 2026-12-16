@@ -19,8 +19,26 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token and valid user ID |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid user_id. 4. Add header Authorization: Bot {token}. 5. Send the request. |
 | Expected Result | HTTP 200 OK, response JSON contains user ID, username, and global_name when available |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | (The API successfully returned HTTP 200 OK. The JSON response displayed the requested user's ID, username, and global_name when available.) |
+| Status | PASS |
+| Output | {
+    "id": "1582730268756807743",
+    "username": "testing weapons on homeless",
+    "avatar": null,
+    "discriminator": "2650",
+    "public_flags": 0,
+    "flags": 0,
+    "bot": true,
+    "banner": null,
+    "accent_color": null,
+    "global_name": null,
+    "avatar_decoration_data": null,
+    "collectibles": null,
+    "display_name_styles": null,
+    "banner_color": null,
+    "clan": null,
+    "primary_guild": null
+} |
 
 ## Test Case 2: Get Guild Roles - API Discord
 
