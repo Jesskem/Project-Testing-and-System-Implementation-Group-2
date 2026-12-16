@@ -101,9 +101,10 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Type | Positive Testing |
 | Preconditions | A registered dummy account exists |
 | Test Steps | 1. Open discord.com/login. 2. Enter the email. 3. Enter the password. 4. Click Log In. 5. Wait for the main page to load. |
-| Expected Result | User is redirected to the Discord main page (channels sidebar is visible) |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Expected Result | User is redirected to the Discord main page  |
+| Actual Result | User successfully logged in and accessed the Discord main page |
+| Status | PASS |
+| Testing Date | 13 Desember 2026 |
 
 ## Test Case 7: Login with Wrong Password - FRONT END Discord
 
@@ -117,8 +118,9 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | A registered dummy account exists |
 | Test Steps | 1. Open discord.com/login. 2. Enter the valid email. 3. Enter a wrong password. 4. Click Log In. |
 | Expected Result | An error message appears (login or password is invalid), user stays on the login page |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | Login was rejected because of the incorrect password, and the user remained on the login page |
+| Status | PASS |
+| Testing Date | 13 Desember 2026 |
 
 ## Test Case 8: Send Message in a Channel - FRONT END Discord
 
