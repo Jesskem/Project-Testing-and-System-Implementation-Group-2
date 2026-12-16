@@ -35,7 +35,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token and bot is a member of the server |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 200 OK, response returns a JSON array containing role ID, name, and permissions |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The API successfully returned HTTP 200 OK. The response contained a JSON array of roles available in the specified Discord server, including role IDs, names, permissions, positions, and other role attributes. |
 | Status | PASS |
 | Output | "id": "1582792017052700827", "name": "@everyone", "permissions": "2248473465835073", "position": 0, "color": 0; "id": "1582795171387416738", "name": "testing guns on homeless", "permissions": "268436484", "position": 1, "managed": true; "id": "1582796366395080785", "name": "API Tester Role", "permissions": "2248473465835073", "position": 1, "color": 3447003; "id": "1582808242877112400", "name": "API Tester Role", "permissions": "2248473465835073", "position": 1, "color": 3447003 |
 | Test Date | 16/12/2026 |
@@ -51,7 +51,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token and bot has Manage Roles permission |
 | Test Steps | 1. Open Postman. 2. Set method to POST. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. In Body (raw JSON) enter {"name": "API Tester Role", "color": 3447003}. 6. Send the request. |
 | Expected Result | HTTP 200 OK, response contains the newly created role ID and name "API Tester Role" |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The API successfully returned HTTP 200 OK. A new role named "API Tester Role" was successfully created in the specified Discord server. The response contained the newly created role ID, name, color, permissions, and other role attributes. |
 | Status | PASS |
 | Output | {"id": "1582837071054110821","name": "API Tester Role","description": null,"permissions": "2248473465835073","position": 1,"color": 3447003,"colors": {"primary_color": 3447003,"secondary_color": null,"tertiary_color": null},"hoist": false,"managed": false,"mentionable": false,"icon": null,"unicode_emoji": null,"flags": 0 |
 | Test Date | 16/12/2026 |
@@ -67,7 +67,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token and bot has Ban Members permission |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 200 OK, response returns a JSON array containing banned user information. An empty array is acceptable if there are no bans |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The API successfully returned HTTP 200 OK. The response displayed a JSON array containing the list of banned users in the specified Discord server. If no users were banned, the API returned an empty JSON array. |
 | Status | PASS |
 | Output | [] |
 | Test Date | 16/12/2026 |
@@ -83,7 +83,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | Valid bot token |
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with an invalid user ID. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 400 Bad Request, response indicates that the user ID is invalid or malformed |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The API successfully rejected the request containing an invalid user ID. It returned HTTP 400 Bad Request with error code 50035 (Invalid Form Body). The response indicated that the provided user ID was not a valid Discord snowflake. |
 | Status | PASS |
 | Output | {"message": "Invalid Form Body","code": 50035,"errors": {"user_id": {"_errors": [{"code": "NUMBER_TYPE_COERCE","message": "Value \"invalid_user_id\" is not snowflake."}]}}} |
 | Test Date | 16/12/2026 |
