@@ -37,13 +37,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 200 OK, response returns a JSON array containing role ID, name, and permissions |
 | Actual Result | (isi setelah test dijalankan) |
 | Status | PASS |
-| Output | "id": "1582792017052700827", "name": "@everyone", "description": null, "permissions": "2248473465835073","position": 0,"color": 0, "colors": {"primary_color": 0,"secondary_color": null,"tertiary_color": null },
-"hoist": false,"managed": false, "mentionable": false, "icon": null,"unicode_emoji": null, "flags": 0 },  {  "id": "1582795171387416738",  "name": "testing guns on homeless",  "description": null,
-"permissions": "268436484", "position": 1,"color": 0, "colors": { "primary_color": 0,"secondary_color": null,"tertiary_color": null}, "hoist": false,"managed": true,"mentionable": false,"icon": null,
-"unicode_emoji": null,"tags": { "bot_id": "1582730268756807743" },"flags": 0},{"id": "1582796366395080785","name": "API Tester Role", "description": null,"permissions": "2248473465835073","position": 1,"color": 3447003,
-"colors": {"primary_color": 3447003,"secondary_color": null,"tertiary_color": null},"hoist": false,"managed": false,"mentionable": false,"icon": null,"unicode_emoji": null,"flags": 0},{"id": "1582808242877112400",
-"name": "API Tester Role","description": null,"permissions": "2248473465835073","position": 1,"color": 3447003,"colors": {"primary_color": 3447003,"secondary_color": null,"tertiary_color": null},"hoist": false,
-"managed": false,"mentionable": false,"icon": null, "unicode_emoji": null,"flags": 0} |
+| Output | "id": "1582792017052700827", "name": "@everyone", "permissions": "2248473465835073", "position": 0, "color": 0; "id": "1582795171387416738", "name": "testing guns on homeless", "permissions": "268436484", "position": 1, "managed": true; "id": "1582796366395080785", "name": "API Tester Role", "permissions": "2248473465835073", "position": 1, "color": 3447003; "id": "1582808242877112400", "name": "API Tester Role", "permissions": "2248473465835073", "position": 1, "color": 3447003 |
 | Test Date | 16/12/2026 |
 
 ## Test Case 3: Create a New Role - API Discord
