@@ -1,7 +1,7 @@
 # Test Cases - Dimas
 
 Aplikasi: Discord
-Tools: Postman (API), Katalon Recorder (Interface)
+Tools: Postman (API), Selenium(Interface)
 
 ---
 
@@ -100,7 +100,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and owns a server (or has Manage Channels permission) |
 | Test Steps | 1. Open the server. 2. Click the "+" icon next to "Text Channels". 3. Choose "Text" channel type. 4. Enter the channel name "testing-channel". 5. Click Create Channel. |
 | Expected Result | The new channel "testing-channel" appears in the Text Channels list and opens automatically |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The user successfully created a new text channel named "testing-channel". The channel appeared in the Text Channels list and opened automatically. |
 | Status | PASS  |
 
 ## Test Case 7: Edit a Message - FRONT END Discord
@@ -115,7 +115,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and has sent a message in a text channel |
 | Test Steps | 1. Hover over the user's own message. 2. Click the "Edit" (pencil) icon. 3. Change the text to "Message edited by tester". 4. Press Enter. |
 | Expected Result | The message text is updated and an "(edited)" label appears next to it |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The message was successfully updated to "Message edited by tester". The "(edited)" label appeared next to the message, indicating that the edit was successful. |
 | Status | PASS |
 
 ## Test Case 8: Add Reaction to a Message - FRONT END Discord
@@ -130,7 +130,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and a message exists in a text channel |
 | Test Steps | 1. Hover over a message. 2. Click the "Add Reaction" icon. 3. Select the thumbs up emoji. |
 | Expected Result | The thumbs up reaction appears below the message with a count of 1 |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The thumbs up emoji reaction was successfully added to the selected message and appeared below it with a reaction count of 1. |
 | Status | PASS |
 
 ## Test Case 9: Search Messages - FRONT END Discord
@@ -145,7 +145,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and the server contains a message with the keyword "testing" |
 | Test Steps | 1. Open the server. 2. Click the search box at the top right. 3. Type "testing". 4. Press Enter. |
 | Expected Result | The search results panel shows messages containing the keyword "testing" |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The search feature did not display the expected results when searching for the keyword "testing". The search results panel failed to show messages containing the specified keyword. |
 | Status | FAIL |
 
 ## Test Case 10: Send Friend Request to Non-existent Username - FRONT END Discord
@@ -160,6 +160,6 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in |
 | Test Steps | 1. Click "Friends" on the home page. 2. Click "Add Friend". 3. Enter the username "zz_user_not_exist_98765". 4. Click Send Friend Request. |
 | Expected Result | An error message appears (user not found / unable to send request) and no request is created |
-| Actual Result | (isi setelah test dijalankan) |
+| Actual Result | The system rejected the friend request because the entered username "zz_user_not_exist_98765" does not exist. An error message appeared, and no friend request was created. |
 | Status | PASS |
 
