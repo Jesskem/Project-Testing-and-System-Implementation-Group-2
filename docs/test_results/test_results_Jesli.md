@@ -39,12 +39,4 @@
 | Frontend Testing | 5 | 5 | 0 |
 | **Total** | **10** | **10** | **0** |
 
-## 5. Conclusion
 
-All 10 assigned test cases were successfully executed.
-
-API testing using Postman verified Discord bot information retrieval, guild retrieval, message creation, message deletion, and invalid token handling.
-
-Frontend testing using Katalon Studio verified login functionality, message sending, server creation, and logout functionality.
-
-Based on the recorded execution results, all 10 test cases passed successfully.
