@@ -150,8 +150,9 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in |
 | Test Steps | 1. Click the "+" (Add a Server) button in the sidebar. 2. Choose "Create My Own". 3. Choose "For me and my friends". 4. Enter the server name "Testing Server". 5. Click Create. |
 | Expected Result | The new server appears in the server list and opens with default channels |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | A new Discord server was successfully created and appeared in the server list |
+| Status | PASS |
+| Testing Date | 13 Desember 2026 |
 
 ## Test Case 10: Logout - FRONT END Discord
 
@@ -165,5 +166,6 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in |
 | Test Steps | 1. Click User Settings (gear icon). 2. Scroll to the bottom of the menu. 3. Click Log Out. 4. Confirm Log Out. |
 | Expected Result | User is logged out and redirected to the login page |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | The user was successfully logged out and redirected to the Discord login page. |
+| Status | PASS |
+| Testing Date | 13 Desember 2026 |
