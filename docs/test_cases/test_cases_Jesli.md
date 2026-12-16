@@ -134,8 +134,9 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and has access to a text channel |
 | Test Steps | 1. Open a text channel. 2. Click the message box. 3. Type "Test message system testing". 4. Press Enter. |
 | Expected Result | The message appears in the channel with the user's name and timestamp |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | The message was successfully sent and displayed in the selected Discord text channel using Katalon Studio. |
+| Status | PASS |
+| Testing Date | 13 Desember 2026 |
 
 ## Test Case 9: Create a New Server - FRONT END Discord
 
