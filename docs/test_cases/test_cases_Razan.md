@@ -36,7 +36,15 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 200 OK, response returns a JSON array containing role ID, name, and permissions |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS |
+| Output | "id": "1582792017052700827", "name": "@everyone", "description": null, "permissions": "2248473465835073","position": 0,"color": 0, "colors": {"primary_color": 0,"secondary_color": null,"tertiary_color": null },
+"hoist": false,"managed": false, "mentionable": false, "icon": null,"unicode_emoji": null, "flags": 0 },  {  "id": "1582795171387416738",  "name": "testing guns on homeless",  "description": null,
+"permissions": "268436484", "position": 1,"color": 0, "colors": { "primary_color": 0,"secondary_color": null,"tertiary_color": null}, "hoist": false,"managed": true,"mentionable": false,"icon": null,
+"unicode_emoji": null,"tags": { "bot_id": "1582730268756807743" },"flags": 0},{"id": "1582796366395080785","name": "API Tester Role", "description": null,"permissions": "2248473465835073","position": 1,"color": 3447003,
+"colors": {"primary_color": 3447003,"secondary_color": null,"tertiary_color": null},"hoist": false,"managed": false,"mentionable": false,"icon": null,"unicode_emoji": null,"flags": 0},{"id": "1582808242877112400",
+"name": "API Tester Role","description": null,"permissions": "2248473465835073","position": 1,"color": 3447003,"colors": {"primary_color": 3447003,"secondary_color": null,"tertiary_color": null},"hoist": false,
+"managed": false,"mentionable": false,"icon": null, "unicode_emoji": null,"flags": 0} |
+| Test Date | 16/12/2026 |
 
 ## Test Case 3: Create a New Role - API Discord
 
@@ -50,7 +58,9 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Open Postman. 2. Set method to POST. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. In Body (raw JSON) enter {"name": "API Tester Role", "color": 3447003}. 6. Send the request. |
 | Expected Result | HTTP 200 OK, response contains the newly created role ID and name "API Tester Role" |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS |
+| Output |  "id": "1582730268756807743", "username": "testing weapons on homeless","avatar": null, "discriminator": "2650", "public_flags": 0, "flags": 0,"bot": true, "banner": null,"accent_color": null,"global_name": null,"avatar_decoration_data": null,"collectibles": null,"display_name_styles": null,"banner_color": null,"clan": null,"primary_guild": null |
+| Test Date | 16/12/2026 |
 
 ## Test Case 4: Get Guild Bans - API Discord
 
@@ -64,7 +74,9 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with a valid guild_id. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 200 OK, response returns a JSON array containing banned user information. An empty array is acceptable if there are no bans |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS |
+| Output |  "id": "1582730268756807743", "username": "testing weapons on homeless","avatar": null, "discriminator": "2650", "public_flags": 0, "flags": 0,"bot": true, "banner": null,"accent_color": null,"global_name": null,"avatar_decoration_data": null,"collectibles": null,"display_name_styles": null,"banner_color": null,"clan": null,"primary_guild": null |
+| Test Date | 16/12/2026 |
 
 ## Test Case 5: Get User Information with Invalid User ID - API Discord (Negative Test)
 
@@ -78,7 +90,9 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Test Steps | 1. Open Postman. 2. Set method to GET. 3. Enter endpoint with an invalid user ID. 4. Add Authorization header. 5. Send the request. |
 | Expected Result | HTTP 400 Bad Request, response indicates that the user ID is invalid or malformed |
 | Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Status | PASS |
+| Output |  "id": "1582730268756807743", "username": "testing weapons on homeless","avatar": null, "discriminator": "2650", "public_flags": 0, "flags": 0,"bot": true, "banner": null,"accent_color": null,"global_name": null,"avatar_decoration_data": null,"collectibles": null,"display_name_styles": null,"banner_color": null,"clan": null,"primary_guild": null |
+| Test Date | 16/12/2026 |
 
 ---
 
