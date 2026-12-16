@@ -53,7 +53,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Expected Result | HTTP 200 OK, response contains the newly created role ID and name "API Tester Role" |
 | Actual Result | (isi setelah test dijalankan) |
 | Status | PASS |
-| Output |  "id": "1582730268756807743", "username": "testing weapons on homeless","avatar": null, "discriminator": "2650", "public_flags": 0, "flags": 0,"bot": true, "banner": null,"accent_color": null,"global_name": null,"avatar_decoration_data": null,"collectibles": null,"display_name_styles": null,"banner_color": null,"clan": null,"primary_guild": null |
+| Output | {"id": "1582837071054110821","name": "API Tester Role","description": null,"permissions": "2248473465835073","position": 1,"color": 3447003,"colors": {"primary_color": 3447003,"secondary_color": null,
+"tertiary_color": null},"hoist": false,"managed": false,"mentionable": false,"icon": null,"unicode_emoji": null,"flags": 0 |
 | Test Date | 16/12/2026 |
 
 ## Test Case 4: Get Guild Bans - API Discord
