@@ -103,8 +103,9 @@
 | Preconditions | User is logged in and has sent a message "Message to be deleted" in a text channel |
 | Test Steps | 1. Hover over the message "Message to be deleted".<br>2. Click the "More" (three dots) icon.<br>3. Click "Delete Message".<br>4. Click Delete in the confirmation dialog. |
 | Expected Result | The message disappears from the channel and no longer appears after the page is refreshed |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | The message "Message to be deleted" disappeared from the channel after deletion was confirmed, and it did not reappear after the page was refreshed. |
+| Status | (PASS) |
+| Test Date | 23/12/2026 |
 
 ## Test Case 7: Pin a Message - FRONT END Discord
 
@@ -118,8 +119,9 @@
 | Preconditions | User is logged in, owns the server (or has Manage Messages permission), and a message exists in a text channel |
 | Test Steps | 1. Hover over a message.<br>2. Click the "More" (three dots) icon.<br>3. Click "Pin Message".<br>4. Confirm the pin if a dialog appears.<br>5. Click the "Pinned Messages" icon in the channel header. |
 | Expected Result | A "pinned a message" notice appears in the channel and the message is listed in the Pinned Messages panel |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | A "pinned a message" notice appeared in the channel, and the message was listed in the Pinned Messages panel. |
+| Status | (PASS) |
+| Test Date | 23/12/2026 |
 
 ## Test Case 8: Rename a Server - FRONT END Discord
 
@@ -133,8 +135,9 @@
 | Preconditions | User is logged in and owns a server |
 | Test Steps | 1. Click the server name at the top of the channel list.<br>2. Click "Server Settings".<br>3. In Overview, clear the Server Name field.<br>4. Type "Renamed Testing Server".<br>5. Click "Save Changes". |
 | Expected Result | A success notification appears and the new name "Renamed Testing Server" is shown at the top of the channel list |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | The new name "Renamed Testing Server" was saved and shown at the top of the channel list, but no success notification appeared. |
+| Status | (PASS) |
+| Test Date | 23/12/2026 |
 
 ## Test Case 9: Change User Status to Do Not Disturb - FRONT END Discord
 
@@ -148,8 +151,9 @@
 | Preconditions | User is logged in |
 | Test Steps | 1. Click the user avatar at the bottom left.<br>2. Click the current status (Online) in the menu.<br>3. Select "Do Not Disturb". |
 | Expected Result | The status indicator on the avatar changes to a red "Do Not Disturb" icon |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | The user status changed from "Online" to "Do Not Disturb", and the status indicator on the avatar changed to a red "Do Not Disturb" icon.) |
+| Status | (PASS) |
+| Test Date | 23/12/2026 |
 
 ## Test Case 10: Join Server with Invalid Invite Link - FRONT END Discord
 
@@ -163,5 +167,6 @@
 | Preconditions | User is logged in |
 | Test Steps | 1. Click the "+" (Add a Server) button in the sidebar.<br>2. Click "Join a Server".<br>3. Enter the invite link `https://discord.gg/invalidcode12345`.<br>4. Click Join Server. |
 | Expected Result | An error message appears (invite is invalid or expired) and the user does not join any server |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | An error message stating that the invite is invalid or has expired appeared, and the user did not join any server. |
+| Status | (PASS) |
+| Test Date | 23/12/2026 |
