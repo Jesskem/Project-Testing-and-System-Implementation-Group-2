@@ -1,0 +1,48 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+TS_Jesli_Discord,Chrome 159.0.8154.113,,,23-12-2026 01:38:00,23-12-2026 01:38:55,54.993s,PASSED
+,,,,,,,
+Test Cases/TC-FE-01-Login Succesfully,Chrome 159.0.8154.113,,,23-12-2026 01:38:00,23-12-2026 01:38:04,3.758s,PASSED
+openBrowser(null),Chrome 159.0.8154.113,,,23-12-2026 01:38:01,23-12-2026 01:38:02,1.301s,PASSED
+"navigateToUrl(""https://discord.com/login"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:02,23-12-2026 01:38:03,1.000s,PASSED
+"setText(findTestObject(""Page_Discord/input_Email or Phone Number""), ""jessleykennard0@gmail.com"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:03,23-12-2026 01:38:04,1.163s,PASSED
+"setEncryptedText(findTestObject(""Page_Discord/input_Password""), ""d/WdezKCMXLcKgUm/tcxmg=="")",Chrome 159.0.8154.113,,,23-12-2026 01:38:04,23-12-2026 01:38:04,0.103s,PASSED
+"click(findTestObject(""Page_Discord/div_Log In""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:04,23-12-2026 01:38:04,0.060s,PASSED
+,,,,,,,
+Test Cases/TC-FE-02-LoginWithInvalidPass,Chrome 159.0.8154.113,,,23-12-2026 01:38:04,23-12-2026 01:38:07,3.057s,PASSED
+openBrowser(null),Chrome 159.0.8154.113,,,23-12-2026 01:38:04,23-12-2026 01:38:05,0.829s,PASSED
+"navigateToUrl(""https://discord.com/login"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:05,23-12-2026 01:38:06,0.965s,PASSED
+"setText(findTestObject(""Page_Discord/input_Email or Phone Number""), ""jessleykennard0@gmail.com"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:06,23-12-2026 01:38:07,1.121s,PASSED
+"setEncryptedText(findTestObject(""Page_Discord/input_Password""), ""E5OpziBTIcS+QhhkYfROTQ=="")",Chrome 159.0.8154.113,,,23-12-2026 01:38:07,23-12-2026 01:38:07,0.065s,PASSED
+"click(findTestObject(""Page_Discord/div_Log In""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:07,23-12-2026 01:38:07,0.052s,PASSED
+,,,,,,,
+Test Cases/TC-FE-03-Send Message,Chrome 159.0.8154.113,,,23-12-2026 01:38:07,23-12-2026 01:38:13,6.090s,PASSED
+openBrowser(null),Chrome 159.0.8154.113,,,23-12-2026 01:38:07,23-12-2026 01:38:08,0.826s,PASSED
+"navigateToUrl(""https://discord.com/login"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:08,23-12-2026 01:38:09,1.146s,PASSED
+"setText(findTestObject(""Page_Discord/input_Email or Phone Number""), ""jessleykennard0@gmail.com"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:09,23-12-2026 01:38:11,1.356s,PASSED
+"setEncryptedText(findTestObject(""Page_Discord/input_Password""), ""d/WdezKCMXLcKgUm/tcxmg=="")",Chrome 159.0.8154.113,,,23-12-2026 01:38:11,23-12-2026 01:38:11,0.089s,PASSED
+"sendKeys(findTestObject(""Page_Discord/input_Password""), Keys.chord(ENTER))",Chrome 159.0.8154.113,,,23-12-2026 01:38:11,23-12-2026 01:38:11,0.048s,PASSED
+"click(findTestObject(""Page_Discord  Friends/div_DTT""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:11,23-12-2026 01:38:13,2.126s,PASSED
+"setText(findTestObject(""Page_Discord  general  DC Testing Test/div_Message general""), ""testing - TC - FE - 03  "")",Chrome 159.0.8154.113,,,23-12-2026 01:38:13,23-12-2026 01:38:13,0.418s,PASSED
+"sendKeys(findTestObject(""Page_Discord  general  DC Testing Test/div_Message general""), Keys.chord(ENTER))",Chrome 159.0.8154.113,,,23-12-2026 01:38:13,23-12-2026 01:38:13,0.045s,PASSED
+,,,,,,,
+Test Cases/TC-FE-04-Create New Server,Chrome 159.0.8154.113,,,23-12-2026 01:38:13,23-12-2026 01:38:20,6.317s,PASSED
+openBrowser(null),Chrome 159.0.8154.113,,,23-12-2026 01:38:13,23-12-2026 01:38:14,0.974s,PASSED
+"navigateToUrl(""https://discord.com/login"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:14,23-12-2026 01:38:15,1.035s,PASSED
+"setText(findTestObject(""Page_Discord/input_Email or Phone Number""), ""jessleykennard0@gmail.com"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:15,23-12-2026 01:38:17,1.320s,PASSED
+"setEncryptedText(findTestObject(""Page_Discord/input_Password""), ""d/WdezKCMXLcKgUm/tcxmg=="")",Chrome 159.0.8154.113,,,23-12-2026 01:38:17,23-12-2026 01:38:17,0.092s,PASSED
+"sendKeys(findTestObject(""Page_Discord/input_Password""), Keys.chord(ENTER))",Chrome 159.0.8154.113,,,23-12-2026 01:38:17,23-12-2026 01:38:17,0.044s,PASSED
+"click(findTestObject(""Page_Discord  Friends/svg_img""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:17,23-12-2026 01:38:19,2.210s,PASSED
+"click(findTestObject(""Page_Discord  Friends/button_Create My Own""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:19,23-12-2026 01:38:19,0.153s,PASSED
+"click(findTestObject(""Page_Discord  Friends/button_For me and my friends""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:19,23-12-2026 01:38:19,0.055s,PASSED
+"setText(findTestObject(""Page_Discord  Friends/input_Server Name""), ""server testing"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:19,23-12-2026 01:38:19,0.087s,PASSED
+"click(findTestObject(""Page_Discord  Friends/span_Create""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:19,23-12-2026 01:38:20,0.321s,PASSED
+,,,,,,,
+Test Cases/TC-FE-05-Logout,Chrome 159.0.8154.113,,,23-12-2026 01:38:20,23-12-2026 01:38:41,21.475s,PASSED
+openBrowser(null),Chrome 159.0.8154.113,,,23-12-2026 01:38:20,23-12-2026 01:38:21,0.955s,PASSED
+"navigateToUrl(""https://discord.com/login"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:21,23-12-2026 01:38:22,1.048s,PASSED
+"setText(findTestObject(""Page_Discord/input_Email or Phone Number""), ""jessleykennard0@gmail.com"")",Chrome 159.0.8154.113,,,23-12-2026 01:38:22,23-12-2026 01:38:23,1.161s,PASSED
+"setEncryptedText(findTestObject(""Page_Discord/input_Password""), ""d/WdezKCMXLcKgUm/tcxmg=="")",Chrome 159.0.8154.113,,,23-12-2026 01:38:23,23-12-2026 01:38:23,0.062s,PASSED
+"sendKeys(findTestObject(""Page_Discord/input_Password""), Keys.chord(ENTER))",Chrome 159.0.8154.113,,,23-12-2026 01:38:23,23-12-2026 01:38:23,0.087s,PASSED
+"click(findTestObject(""Page_Discord  Friends/path_path""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:23,23-12-2026 01:38:41,17.575s,PASSED
+"click(findTestObject(""Page_Discord  Friends/div_Log Out""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:41,23-12-2026 01:38:41,0.507s,PASSED
+"click(findTestObject(""Page_Discord  Friends/div_Log Out_1""))",Chrome 159.0.8154.113,,,23-12-2026 01:38:41,23-12-2026 01:38:41,0.055s,PASSED
