@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="TS_Jesli_Discord" time="40.753" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0">
+   <testsuite name="TS_Jesli_Discord" tests="5" passed="5" failures="0" errors="0" incompleted="0" skipped="0" time="40.753" timestamp="2026-12-22T18:38:00.916Z" hostname="jessleykennard - 192.168.1.75" id="Test Suites/TS_Jesli_Discord" status="PASSED">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/jessleykennard/Katalon Studio/My First Web Recording Project/Reports/20261223_013759/TS_Jesli_Discord/20261223_013759"/>
+         <property name="logFiles" value="/Users/jessleykennard/Katalon Studio/My First Web Recording Project/Reports/20261223_013759/TS_Jesli_Discord/20261223_013759/execution0.log, /Users/jessleykennard/Katalon Studio/My First Web Recording Project/Reports/20261223_013759/TS_Jesli_Discord/20261223_013759/console0.log"/>
+         <property name="attachments" value=""/>
+         <property name="executionBindingVariables" value="[]"/>
+         <property name="hostName" value="jessleykennard - 192.168.1.75"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="11.8.0"/>
+         <property name="browser" value="Chrome 159.0.8154.113"/>
+         <property name="userFullName" value="Jessley Kennard"/>
+         <property name="hostAddress" value="192.168.1.75"/>
+         <property name="sessionId" value="7d32f3636bd23ae8ea290e0fb990b0f8"/>
+         <property name="projectName" value="My First Web Recording Project"/>
+         <property name="seleniumVersion" value="4.46.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/TC-FE-01-Login Succesfully" time="3.758" classname="Test Cases/TC-FE-01-Login Succesfully" status="PASSED">
+         <system-out><![CDATA[23-12-2026T01:38:00 - [TEST_CASE][PASSED] - Test Cases/TC-FE-01-Login Succesfully: Test Cases/TC-FE-01-Login Succesfully
+
+23-12-2026T01:38:01 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+23-12-2026T01:38:01 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+23-12-2026T01:38:01 - [MESSAGE][INFO] - User set preference: ['args', '[disable-features=LocalNetworkAccessChecks]']
+
+23-12-2026T01:38:01 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+23-12-2026T01:38:01 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+23-12-2026T01:38:02 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+23-12-2026T01:38:02 - [TEST_STEP][PASSED] - navigateToUrl("https://discord.com/login"): Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:03 - [MESSAGE][PASSED] - Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:03 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Discord/input_Email or Phone Number"), "jessleykennard0@gmail.com"): Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:04 - [MESSAGE][PASSED] - Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:04 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Discord/input_Password"), "d/WdezKCMXLcKgUm/tcxmg=="): Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:04 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:04 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord/div_Log In")): Object: 'Object Repository/Page_Discord/div_Log In' is clicked on
+
+23-12-2026T01:38:04 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord/div_Log In' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC-FE-02-LoginWithInvalidPass" time="3.057" classname="Test Cases/TC-FE-02-LoginWithInvalidPass" status="PASSED">
+         <system-out><![CDATA[23-12-2026T01:38:04 - [TEST_CASE][PASSED] - Test Cases/TC-FE-02-LoginWithInvalidPass: Test Cases/TC-FE-02-LoginWithInvalidPass
+
+23-12-2026T01:38:04 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+23-12-2026T01:38:04 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+23-12-2026T01:38:04 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+23-12-2026T01:38:04 - [MESSAGE][INFO] - User set preference: ['args', '[disable-features=LocalNetworkAccessChecks]']
+
+23-12-2026T01:38:04 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+23-12-2026T01:38:04 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+23-12-2026T01:38:05 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+23-12-2026T01:38:05 - [TEST_STEP][PASSED] - navigateToUrl("https://discord.com/login"): Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:06 - [MESSAGE][PASSED] - Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:06 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Discord/input_Email or Phone Number"), "jessleykennard0@gmail.com"): Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:07 - [MESSAGE][PASSED] - Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:07 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Discord/input_Password"), "E5OpziBTIcS+QhhkYfROTQ=="): Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:07 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:07 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord/div_Log In")): Object: 'Object Repository/Page_Discord/div_Log In' is clicked on
+
+23-12-2026T01:38:07 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord/div_Log In' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC-FE-03-Send Message" time="6.09" classname="Test Cases/TC-FE-03-Send Message" status="PASSED">
+         <system-out><![CDATA[23-12-2026T01:38:07 - [TEST_CASE][PASSED] - Test Cases/TC-FE-03-Send Message: Test Cases/TC-FE-03-Send Message
+
+23-12-2026T01:38:07 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+23-12-2026T01:38:07 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+23-12-2026T01:38:07 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+23-12-2026T01:38:07 - [MESSAGE][INFO] - User set preference: ['args', '[disable-features=LocalNetworkAccessChecks]']
+
+23-12-2026T01:38:07 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+23-12-2026T01:38:07 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+23-12-2026T01:38:08 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+23-12-2026T01:38:08 - [TEST_STEP][PASSED] - navigateToUrl("https://discord.com/login"): Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:09 - [MESSAGE][PASSED] - Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:09 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Discord/input_Email or Phone Number"), "jessleykennard0@gmail.com"): Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:11 - [MESSAGE][PASSED] - Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:11 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Discord/input_Password"), "d/WdezKCMXLcKgUm/tcxmg=="): Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:11 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:11 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Discord/input_Password"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:11 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:11 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/div_DTT")): Object: 'Object Repository/Page_Discord  Friends/div_DTT' is clicked on
+
+23-12-2026T01:38:13 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/div_DTT' is clicked on
+
+23-12-2026T01:38:13 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Discord  general  DC Testing Test/div_Message general"), "testing - TC - FE - 03  "): Text 'testing - TC - FE - 03  ' is set on object 'Object Repository/Page_Discord  general  DC Testing Test/div_Message general'
+
+23-12-2026T01:38:13 - [MESSAGE][PASSED] - Text 'testing - TC - FE - 03  ' is set on object 'Object Repository/Page_Discord  general  DC Testing Test/div_Message general'
+
+23-12-2026T01:38:13 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Discord  general  DC Testing Test/div_Message general"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord  general  DC Testing Test/div_Message general'
+
+23-12-2026T01:38:13 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord  general  DC Testing Test/div_Message general']]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC-FE-04-Create New Server" time="6.317" classname="Test Cases/TC-FE-04-Create New Server" status="PASSED">
+         <system-out><![CDATA[23-12-2026T01:38:13 - [TEST_CASE][PASSED] - Test Cases/TC-FE-04-Create New Server: Test Cases/TC-FE-04-Create New Server
+
+23-12-2026T01:38:13 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+23-12-2026T01:38:13 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+23-12-2026T01:38:14 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+23-12-2026T01:38:14 - [MESSAGE][INFO] - User set preference: ['args', '[disable-features=LocalNetworkAccessChecks]']
+
+23-12-2026T01:38:14 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+23-12-2026T01:38:14 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+23-12-2026T01:38:14 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+23-12-2026T01:38:14 - [TEST_STEP][PASSED] - navigateToUrl("https://discord.com/login"): Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:15 - [MESSAGE][PASSED] - Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:15 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Discord/input_Email or Phone Number"), "jessleykennard0@gmail.com"): Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:17 - [MESSAGE][PASSED] - Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:17 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Discord/input_Password"), "d/WdezKCMXLcKgUm/tcxmg=="): Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:17 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:17 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Discord/input_Password"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:17 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:17 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/svg_img")): Object: 'Object Repository/Page_Discord  Friends/svg_img' is clicked on
+
+23-12-2026T01:38:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/svg_img' is clicked on
+
+23-12-2026T01:38:19 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/button_Create My Own")): Object: 'Object Repository/Page_Discord  Friends/button_Create My Own' is clicked on
+
+23-12-2026T01:38:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/button_Create My Own' is clicked on
+
+23-12-2026T01:38:19 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/button_For me and my friends")): Object: 'Object Repository/Page_Discord  Friends/button_For me and my friends' is clicked on
+
+23-12-2026T01:38:19 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/button_For me and my friends' is clicked on
+
+23-12-2026T01:38:19 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Discord  Friends/input_Server Name"), "server testing"): Text 'server testing' is set on object 'Object Repository/Page_Discord  Friends/input_Server Name'
+
+23-12-2026T01:38:19 - [MESSAGE][PASSED] - Text 'server testing' is set on object 'Object Repository/Page_Discord  Friends/input_Server Name'
+
+23-12-2026T01:38:19 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/span_Create")): Object: 'Object Repository/Page_Discord  Friends/span_Create' is clicked on
+
+23-12-2026T01:38:20 - [MESSAGE][WARNING] - Element is detached from the DOM while waiting interactable
+
+23-12-2026T01:38:20 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/span_Create' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/TC-FE-05-Logout" time="21.475" classname="Test Cases/TC-FE-05-Logout" status="PASSED">
+         <system-out><![CDATA[23-12-2026T01:38:20 - [TEST_CASE][PASSED] - Test Cases/TC-FE-05-Logout: Test Cases/TC-FE-05-Logout
+
+23-12-2026T01:38:20 - [TEST_STEP][PASSED] - openBrowser(null): Browser is opened with url: 'null'
+
+23-12-2026T01:38:20 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+23-12-2026T01:38:20 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+23-12-2026T01:38:20 - [MESSAGE][INFO] - User set preference: ['args', '[disable-features=LocalNetworkAccessChecks]']
+
+23-12-2026T01:38:20 - [MESSAGE][INFO] - User set preference: ['prefs', '{profile.password_manager_leak_detection=false}']
+
+23-12-2026T01:38:20 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+23-12-2026T01:38:21 - [MESSAGE][PASSED] - Browser is opened with url: 'null'
+
+23-12-2026T01:38:21 - [TEST_STEP][PASSED] - navigateToUrl("https://discord.com/login"): Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:22 - [MESSAGE][PASSED] - Navigate to 'https://discord.com/login' successfully
+
+23-12-2026T01:38:22 - [TEST_STEP][PASSED] - setText(findTestObject("Page_Discord/input_Email or Phone Number"), "jessleykennard0@gmail.com"): Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:23 - [MESSAGE][PASSED] - Text 'jessleykennard0@gmail.com' is set on object 'Object Repository/Page_Discord/input_Email or Phone Number'
+
+23-12-2026T01:38:23 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Page_Discord/input_Password"), "d/WdezKCMXLcKgUm/tcxmg=="): Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:23 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:23 - [TEST_STEP][PASSED] - sendKeys(findTestObject("Page_Discord/input_Password"), Keys.chord(ENTER)): Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:23 - [MESSAGE][PASSED] - Keys 'ENTER + ' sent to object: 'Object Repository/Page_Discord/input_Password'
+
+23-12-2026T01:38:23 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/path_path")): Object: 'Object Repository/Page_Discord  Friends/path_path' is clicked on
+
+23-12-2026T01:38:33 - [MESSAGE][ERROR] - Failed to execute candidate self-healer, trigger AI-SelfHealing: invalid selector: Unable to locate an element with the xpath expression xpath=(//button[@type='button'])[6] because of the following error:
+TypeError: Failed to execute 'evaluate' on 'Document': The result is not a node set, and therefore cannot be converted to the desired type.
+  (Session info: chrome=159.0.8154.113)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '27.0', java.version: '21.0.13.1'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [7d32f3636bd23ae8ea290e0fb990b0f8, findElements {using=xpath, value=xpath=(//button[@type='button'])[6]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 159.0.8154.113, chrome: {chromedriverVersion: 158.0.8127.107 (03768130ff0..., userDataDir: /var/folders/g7/nxh8tyjd399...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53728}, goog:processID: 13429, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:53728/devtoo..., se:cdpVersion: 159.0.8154.113, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, userAgent: Mozilla/5.0 (Macintosh; Int..., webSocketUrl: ws://localhost:3832/session..., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 7d32f3636bd23ae8ea290e0fb990b0f8
+
+23-12-2026T01:38:33 - [MESSAGE][INFO] - [AI Self-Healing] Recovering element locator by using AI Self-Healing...
+
+23-12-2026T01:38:40 - [MESSAGE][INFO] - [AI Self-Healing] Found "1" possible locators:
+ [
+  {
+    "type": "CSS",
+    "value": "button[aria-label\u003d\"User Settings\"]",
+    "semanticLocator": "User Settings button",
+    "confidence": 0.95,
+    "reason": "Matched aria-label\u003d\u0027User Settings\u0027 from the broken object\u0027s captured XPath context; the page contains one enabled button with this label."
+  }
+]
+
+23-12-2026T01:38:40 - [MESSAGE][INFO] - [AI Self-Healing] Verifying locator: "button[aria-label="User Settings"]"
+
+23-12-2026T01:38:40 - [MESSAGE][INFO] - [AI Self-Healing] Found valid locator: "button[aria-label="User Settings"]"
+
+23-12-2026T01:38:40 - [MESSAGE][INFO] - [AI Self-Healing] Screenshot: /Users/jessleykennard/Katalon Studio/My First Web Recording Project/Reports/Self-healing/Object Repository/Page_Discord  Friends/path_path_XPATH.png
+
+23-12-2026T01:38:40 - [MESSAGE][WARNING] - Waiting for element timed out
+
+23-12-2026T01:38:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/path_path' is clicked on
+
+23-12-2026T01:38:41 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/div_Log Out")): Object: 'Object Repository/Page_Discord  Friends/div_Log Out' is clicked on
+
+23-12-2026T01:38:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/div_Log Out' is clicked on
+
+23-12-2026T01:38:41 - [TEST_STEP][PASSED] - click(findTestObject("Page_Discord  Friends/div_Log Out_1")): Object: 'Object Repository/Page_Discord  Friends/div_Log Out_1' is clicked on
+
+23-12-2026T01:38:41 - [MESSAGE][PASSED] - Object: 'Object Repository/Page_Discord  Friends/div_Log Out_1' is clicked on]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[23-12-2026T01:38:00 - [TEST_SUITE][PASSED] - TS_Jesli_Discord: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>
