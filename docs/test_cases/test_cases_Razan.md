@@ -104,8 +104,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in |
 | Test Steps | 1. Open User Settings. 2. Select Profiles. 3. Find the Display Name field. 4. Change the display name to "Tester Discord". 5. Click Save Changes. |
 | Expected Result | Display name is successfully updated and the new name appears on the user's profile |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | Display name berhasil diubah menjadi "Tester Discord" dan nama baru tampil pada profil pengguna |
+| Status | PASS |
 
 ## Test Case 7: Upload Profile Avatar - FRONT END Discord
 
@@ -119,8 +119,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and has a valid image file available |
 | Test Steps | 1. Open User Settings. 2. Select Profiles. 3. Click Change Avatar. 4. Select an image from the computer. 5. Adjust the image if necessary. 6. Click Apply and Save Changes. |
 | Expected Result | The new avatar is successfully uploaded and displayed on the user's profile |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | Avatar baru berhasil diunggah dan tampil pada profil pengguna |
+| Status | PASS |
 
 ## Test Case 8: Mute a Server - FRONT END Discord
 
@@ -134,8 +134,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and has joined at least one server |
 | Test Steps | 1. Open a Discord server. 2. Click the server name at the top. 3. Select Notification Settings. 4. Enable Mute Server. 5. Save or close settings if automatically saved. |
 | Expected Result | The server is successfully muted and its notification settings indicate that notifications are disabled |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | Server berhasil di-mute dan opsi "Unmute Server" tampil pada menu server |
+| Status | PASS |
 
 ## Test Case 9: Change Chat Text Size - FRONT END Discord
 
@@ -149,8 +149,8 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in |
 | Test Steps | 1. Open User Settings. 2. Select Accessibility. 3. Find the Chat Font Scaling setting. 4. Change the font size using the available slider. 5. Return to a text channel. |
 | Expected Result | The chat text size changes according to the selected font scaling value |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | Ukuran teks chat berubah sesuai nilai Chat Font Scaling yang dipilih |
+| Status | PASS |
 
 ## Test Case 10: Enable Two-Factor Authentication (2FA) - FRONT END Discord
 
@@ -164,5 +164,5 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Preconditions | User is logged in and has access to account security settings |
 | Test Steps | 1. Open User Settings. 2. Select My Account. 3. Find the Two-Factor Authentication section. 4. Click Enable Two-Factor Auth. 5. Follow setup instructions using an authenticator app. |
 | Expected Result | Discord successfully initiates the 2FA setup process and displays the verification step. After completing verification, 2FA is enabled on the account |
-| Actual Result | (isi setelah test dijalankan) |
-| Status | (PASS / FAIL) |
+| Actual Result | Setup 2FA berhasil dijalankan, verifikasi diterima, dan muncul pesan "2FA is activated!" |
+| Status | PASS |
