@@ -102,7 +102,7 @@ Tools: Postman (API), Katalon Recorder (Interface)
 | Feature | User Profile |
 | Test Type | Positive Testing |
 | Preconditions | User is logged in |
-| Test Steps | 1. Open User Settings. 2. Select Profiles. 3. Find the Display Name field. 4. Change the display name to "Tester Discord". 5. Click Save Changes. |
+| Test Steps | 1. Open User Settings. 2. Select Profiles. 3. Find the Display Name field. 4. Change the display name. 5. Click Save Changes. |
 | Expected Result | Display name is successfully updated and the new name appears on the user's profile |
 | Actual Result | Display name berhasil diubah menjadi "Tester Discord" dan nama baru tampil pada profil pengguna |
 | Status | PASS |
